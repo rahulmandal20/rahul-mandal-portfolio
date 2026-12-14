@@ -1,13 +1,13 @@
-import BackToTop from './components/BackToTop.jsx'
-import Footer from './components/Footer.jsx'
-import Navbar from './components/Navbar.jsx'
-import ScrollProgress from './components/ScrollProgress.jsx'
-import About from './sections/About.jsx'
-import Contact from './sections/Contact.jsx'
-import Education from './sections/Education.jsx'
-import Hero from './sections/Hero.jsx'
-import Projects from './sections/Projects.jsx'
-import Skills from './sections/Skills.jsx'
+import BackToTop from './src/components/BackToTop.jsx'
+import Footer from './src/components/Footer.jsx'
+import Navbar from './src/components/Navbar.jsx'
+import ScrollProgress from './src/components/ScrollProgress.jsx'
+import About from './src/sections/About.jsx'
+import Contact from './src/sections/Contact.jsx'
+import Education from './src/sections/Education.jsx'
+import Hero from './src/sections/Hero.jsx'
+import Projects from './src/sections/Projects.jsx'
+import Skills from './src/sections/Skills.jsx'
 
 function App() {
   return (
